@@ -13,6 +13,8 @@
 > [!NOTE]
 > 本项目基于开源项目 ClassiCube 进行移植和优化，不是 Mojang Studios 的官方 Minecraft 客户端，也不包含官方 Minecraft 音乐。
 
+设备资料：[HoloCubic 平台介绍](https://clocteck.com/pages/holocubic) · [ClocTeck 官网](https://clocteck.com/)
+
 ## 中文
 
 ### 项目简介

@@ -1,3 +1,4 @@
+-- [HoloCubic platform](https://clocteck.com/pages/holocubic) | [ClocTeck website](https://clocteck.com/)
 local APP = {
   DIR = "/sd/apps/classicube",
   MODULE = "/sd/apps/classicube/modules/classicube.so",
