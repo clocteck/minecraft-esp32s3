@@ -1,8 +1,8 @@
-build/
-build-*/
-dist/
-package/modules/*.so
-sdkconfig
-sdkconfig.old
-dependencies.lock
-managed_components/
+__pycache__/
+*.pyc
+*.raw
+*.elf
+*.o
+!engine/lib/libsoftgpu.a
+!package/modules/minecraft.so
+!reports/*.log
