@@ -1,0 +1,33 @@
+STRATA memory=start int_free=138700 int_largest=55296 ps_free=4614744 hot_tex=0 tile_rgb=0 hit_bits=0 y_index=0 stream_workers=0 light=0
+STRATA workers=2 width=224 height=168 strips=7 rows=24 last_rows=24 cap=32 stats=0
+STRATA AUDIO I2S 16000 Hz 16 bit TX
+STRATA memory=ready int_free=44832 int_largest=7936 ps_free=2904604 hot_tex=4096 tile_rgb=0 hit_bits=0 y_index=0 stream_workers=2 light=324
+STRATA depth_internal=43008 scratch_internal=9728 dma_internal=12800 ps_frames=150528 ps_atlas=32768 ps_depth=32256 ps_scratch=0
+STRATA init_ms=619 near=46 far=576
+STRATA foliage=cutout
+STRATA sample=0 map=0 n=60 wall_us=3367676 fps100=1781 busy_us=54886 worst_us=73110 tris=6699 peak=7665 overflow=0 battle=0 p95_busy=60842 late=20 boss_hp=180 core0=23 core1=7 seam=144 pages=100 loaded=100 chapter=0 items=0
+STRATA AUDIO samples=64960 errors=0 gain=614
+STRATA sample=1 map=0 n=60 wall_us=3489698 fps100=1719 busy_us=56823 worst_us=97623 tris=7615 peak=8166 overflow=0 battle=0 p95_busy=62778 late=35 boss_hp=180 core0=63 core1=84 seam=148 pages=138 loaded=146 chapter=0 items=0
+STRATA AUDIO samples=121120 errors=0 gain=614
+STRATA sample=2 map=0 n=60 wall_us=3149855 fps100=1904 busy_us=51230 worst_us=202121 tris=5506 peak=6257 overflow=0 battle=1 p95_busy=55966 late=4 boss_hp=180 core0=71 core1=98 seam=136 pages=142 loaded=184 chapter=0 items=0
+STRATA AUDIO samples=171840 errors=0 gain=614
+STRATA sample=3 map=1 n=60 wall_us=3057711 fps100=1962 busy_us=49740 worst_us=149152 tris=6260 peak=7390 overflow=0 battle=0 p95_busy=57348 late=4 boss_hp=180 core0=71 core1=98 seam=144 pages=121 loaded=121 chapter=0 items=0
+STRATA AUDIO samples=230880 errors=0 gain=614
+STRATA sample=4 map=2 n=60 wall_us=3901535 fps100=1537 busy_us=63744 worst_us=207663 tris=8525 peak=8930 overflow=0 battle=0 p95_busy=67596 late=60 boss_hp=180 core0=67 core1=97 seam=128 pages=112 loaded=112 chapter=0 items=0
+STRATA AUDIO samples=304480 errors=0 gain=614
+STRATA sample=5 map=0 n=60 wall_us=2456667 fps100=2442 busy_us=39668 worst_us=54645 tris=3704 peak=5070 overflow=0 battle=0 p95_busy=44834 late=0 boss_hp=180 core0=61 core1=97 seam=132 pages=110 loaded=110 chapter=0 items=0
+STRATA AUDIO samples=354080 errors=0 gain=614
+STRATA sample=6 map=0 n=60 wall_us=3609838 fps100=1662 busy_us=58915 worst_us=223579 tris=6263 peak=6452 overflow=0 battle=1 p95_busy=60730 late=33 boss_hp=180 core0=64 core1=97 seam=152 pages=125 loaded=125 chapter=0 items=0
+STRATA AUDIO samples=422080 errors=0 gain=614
+STRATA sample=7 map=0 n=60 wall_us=3325019 fps100=1804 busy_us=54155 worst_us=60417 tris=6216 peak=6308 overflow=0 battle=1 p95_busy=57742 late=11 boss_hp=120 core0=64 core1=97 seam=148 pages=126 loaded=126 chapter=0 items=0
+STRATA AUDIO samples=475680 errors=0 gain=614
+STRATA sample=8 map=0 n=60 wall_us=3269298 fps100=1835 busy_us=53296 worst_us=60350 tris=6212 peak=6308 overflow=0 battle=1 p95_busy=56399 late=11 boss_hp=60 core0=76 core1=98 seam=140 pages=126 loaded=126 chapter=0 items=0
+STRATA AUDIO samples=528320 errors=0 gain=614
+STRATA sample=9 map=0 n=60 wall_us=3101334 fps100=1934 busy_us=50445 worst_us=68298 tris=6020 peak=6248 overflow=0 battle=0 p95_busy=57211 late=4 boss_hp=180 core0=62 core1=97 seam=124 pages=128 loaded=185 chapter=0 items=0
+STRATA AUDIO samples=597920 errors=0 gain=614
+STRATA sample=10 map=0 n=60 wall_us=2902974 fps100=2066 busy_us=47055 worst_us=64830 tris=5777 peak=6618 overflow=0 battle=0 p95_busy=51868 late=2 boss_hp=180 core0=61 core1=97 seam=136 pages=122 loaded=150 chapter=0 items=0
+STRATA AUDIO samples=662400 errors=0 gain=614
+STRATA TEST DONE
+STRATA AUDIO samples=683680 errors=0 gain=614
+STRATA memory=released int_free=100292 int_largest=18432 ps_free=4907704 hot_tex=0 tile_rgb=0 hit_bits=0 y_index=0 stream_workers=0 light=0
+STRATA STOP

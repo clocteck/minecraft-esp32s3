@@ -1,0 +1,16 @@
+name = Minecraft
+name_en = Minecraft
+name_zh = 我的世界
+name_zh_cn = 我的世界
+name_zh_tw = 我的世界
+name_zh_hant = 我的世界
+author = wzh
+kind = app
+category = game
+catalog_scope = community
+version = 1.1.0
+entry = main.lua
+description = Strata, an unofficial voxel adventure with three 2048 x 2048 worlds, caves, building and a dragon battle.
+description_en = Strata, an unofficial voxel adventure with three 2048 x 2048 worlds, caves, building and a dragon battle.
+description_zh = 风脊群岛 · 非官方原创方块冒险，三种地形、地下采矿、建造和巨龙战斗。
+description_zh_cn = 风脊群岛 · 非官方原创方块冒险，三种地形、地下采矿、建造和巨龙战斗。

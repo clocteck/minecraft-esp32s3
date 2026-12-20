@@ -1,4 +1,26 @@
-# Minecraft on ESP32-S3 · ClassiCube Port
+# 我的世界 · Minecraft on ESP32-S3
+
+**[风脊群岛 Strata 1.1.0](strata/) · HoloCubic ESP32-S3 · SoftGPU 1.3.2 · 中文 / English**
+
+新版提供三张 2048×2048 格的世界。可以在群岛间飞行，顺着木板路进矿洞采集水晶，或到祭坛挑战风冠巨龙。启动后静置 6 秒即可观看六段自动演示。
+
+[安装文件](strata/package/) · [操作与合成](strata/README.md) · [SoftGPU 开发指南](strata/engine/README.md) · [实机性能](strata/reports/performance.md) · [固件 ABI](strata/firmware/include/module_abi.h)
+
+![风脊群岛主菜单、帆船、峡湾、采矿与巨龙战](strata/docs/Minecraft.png)
+
+| 版本 | 入口 | 安装目录 |
+|---|---|---|
+| 风脊群岛 Strata 1.1.0 | [中英文快速入门](strata/README.md) | [strata/package/](strata/package/) |
+| ClassiCube 移植版 | [中文](#中文) · [English](#english) | [package/](package/) |
+
+两款非官方应用共用设备目录 `/sd/apps/minecraft/`，请单独安装。切换版本前备份原目录，两种存档格式互不兼容。
+
+**English** · For the new offline voxel adventure, open the [Strata quick start](strata/README.md#quick-start) and install [strata/package](strata/package/). The documentation below covers the earlier ClassiCube port. Back up your SD folder before switching editions. The two editions use different save formats.
+
+---
+
+## ClassiCube Port
+
 
 > 在 Cubic/Holo ESP32-S3 动态模块平台上运行的离线 ClassiCube。
 >

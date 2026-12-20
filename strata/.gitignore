@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.raw
+*.elf
+*.o
+!engine/lib/libsoftgpu.a
+!package/modules/strata.so
+!reports/*.log
