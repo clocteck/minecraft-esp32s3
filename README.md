@@ -21,7 +21,7 @@
     └── minecraft.so
 ```
 
-六个安装文件共约 1,033 KiB，静态库已经链接到模块中。更新时保留 `journey2048.bin`。从 1.0.0 更新前请备份应用目录，旧地图不兼容。1.1.0 可直接沿用存档，更新后可移除旧模块。刷新启动器应用列表后打开“我的世界”。
+六个安装文件共约 1,033 KiB，静态库已经链接到模块中。更新时保留 `journey2048.bin`。1.1.0 可直接沿用存档，更新后可移除旧模块。刷新启动器应用列表后打开“我的世界”。
 
 停在启动菜单约 6 秒会进入自动演示。演示按顺序展示潮汐海湾、帆船、冰山、地下采矿、远方山林和巨龙战。按 A 返回主菜单。也可以手动选「自动演示」。演示不会写入旅程存档。
 
@@ -31,7 +31,7 @@
 
 ## Quick start
 
-Copy the contents of [package](package/) into `/sd/apps/minecraft/` on a HoloCubic ESP32-S3 with 8 MiB PSRAM and module ABI v3. Preserve the `modules` subfolder. Keep `journey2048.bin` when upgrading from 1.1.0. Back up 1.0.0 maps before updating. They use an incompatible format. Minecraft follows the system language and supports English and Chinese.
+Copy the contents of [package](package/) into `/sd/apps/minecraft/` on a HoloCubic ESP32-S3 with 8 MiB PSRAM and module ABI v3. Preserve the `modules` subfolder. Keep `journey2048.bin` when upgrading from 1.1.0. Minecraft follows the system language and supports English and Chinese.
 
 Leave the menu idle for six seconds to see the tour. Press A to return. Choose Creative and press the left stick to fly. A climbs and LT descends. Use the right stick to look, press it to cycle weapons, and use RT to attack. X mines and B places a block. Follow the gold arrows uphill to leave the mines. Head to X128 Z188 for the dragon encounter.
 
